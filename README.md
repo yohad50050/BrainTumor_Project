@@ -1,6 +1,6 @@
 # Brain Tumor MRI Prediction — AI FATE 2026, Phase A
 
-Students: Liel (207411604), Yohad (211624317)
+Students: Liel , Yohad 
 
 System name: Brain Tumor MRI Prediction
 
